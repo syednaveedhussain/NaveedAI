@@ -1884,7 +1884,8 @@ body {
     object-fit: contain;
 }
 
-.google-badge-icon {
+.google-badge-icon,
+.claude-badge-icon {
     width: 88px;
     height: 88px;
     padding: 4px;
